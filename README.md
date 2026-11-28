@@ -33,7 +33,7 @@ already have an account.
 
 #### On Phone / Tablet
 
-1. Download [`kino-watch-en-2.01.apk`](https://github.com/viariable/kinopub/raw/refs/heads/master/kino-watch-en-2.01.apk)
+1. Download [`kino-watch-en-2.29.apk`](https://github.com/viariable/kinopub/raw/refs/heads/master/kino-watch-en-2.29.apk)
    and run the installer.
 2. On first launch, a code will appear on screen — enter it on the
    [device activation page](https://kino.watch/device).
@@ -42,7 +42,7 @@ already have an account.
 
 **Option A — Sideload via USB:**
 
-1. Download [`kino-watch-en-2.01.apk`](https://github.com/viariable/kinopub/raw/refs/heads/master/kino-watch-en-2.01.apk)
+1. Download [`kino-watch-en-2.29.apk`](https://github.com/viariable/kinopub/raw/refs/heads/master/kino-watch-en-2.29.apk)
    on a computer, copy it to a USB flash drive, then plug the drive into your TV/streaming
    device and run the installer from there.
 
@@ -50,7 +50,7 @@ already have an account.
 
 1. Install **Downloader by AFTVnews** from the Google Play Store (start typing
    "downloader" and it'll be the first result).
-2. Open Downloader, enter the short code `9120329` in the URL field, and press **Go**.
+2. Open Downloader, enter the short code `2616856` in the URL field, and press **Go**.
 3. Downloader will fetch the APK, prompt you to allow installation, and install the app.
 
 Either way, on first launch a code will appear on screen — enter it on the
